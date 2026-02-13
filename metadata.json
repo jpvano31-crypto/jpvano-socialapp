@@ -1,0 +1,7 @@
+{
+  "name": "JPVano Social App - Project & Prototype",
+  "description": "A modern, lightweight social network architecture and interactive prototype inspired by Instagram, featuring a smart feed, stories, and scalable data structures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
